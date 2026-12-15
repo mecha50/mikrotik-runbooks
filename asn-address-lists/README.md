@@ -13,9 +13,7 @@ Written for RouterOS 7.25.3.
 - The data is downloaded from their repository at run time. No copy is kept here.
 - Pre-publish command check: [tikoci/restraml](https://github.com/tikoci/restraml).
 
-Found a problem? Open an issue in this repo. These scripts are maintained here,
-not by ipverse. If it turns out the prefix data itself is wrong, ipverse accepts
-reports at https://github.com/ipverse/feedback.
+Found a bug or have a question? Please open an issue in this repo.
 
 ## Files
 
