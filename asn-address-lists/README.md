@@ -3,9 +3,7 @@
 Downloads the IPv4 and IPv6 prefixes announced by chosen AS numbers and keeps
 them in firewall address lists for block, allow and routing rules.
 
-> **Status:** written for RouterOS 7.25.3 but **not yet run on a real router or CHR**.
-> Menus and arguments were checked against a published command schema, and the
-> parsing logic was simulated in Python. Treat it as a draft.
+Written for RouterOS 7.25.3.
 
 ## Credits
 

@@ -1,5 +1,5 @@
 # ipverse ASN -> MikroTik address lists (IPv4 + IPv6)
-# Written for RouterOS 7.25.3. NOT YET TESTED on a real router or CHR.
+# Written for RouterOS 7.25.3.
 # Needs a recent 7.x (/file/read, :onerror)
 # Data:   ipverse/as-ip-blocks (CC0 1.0) https://github.com/ipverse/as-ip-blocks
 #         Fetched at run time. Not affiliated with or endorsed by ipverse.
