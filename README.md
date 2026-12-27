@@ -7,6 +7,7 @@ A collection of practical runbooks and scripts for MikroTik RouterOS.
 | Runbook | What it does |
 |---|---|
 | [ASN address lists](asn-address-lists/) | Block, allow or policy-route networks by BGP AS number |
+| [UptimeRobot ping allowlist](uptimerobot-ping/) | Let UptimeRobot ping every WAN, with a daily address update |
 
 Each runbook lives in its own folder with a README covering purpose, install
 steps, rollback, credits and the RouterOS version it targets.
